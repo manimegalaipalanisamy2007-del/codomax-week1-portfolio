@@ -284,3 +284,23 @@ footer {
     }
 
 }
+#testimonials {
+    padding: 80px 5%;
+    background: #0b1020;
+}
+
+#testimonials h2 {
+    color: #00d9e8;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+#testimonials .card {
+    background: #192440;
+    border: 2px solid #00d9e8;
+    border-radius: 25px;
+    padding: 30px;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.8;
+}
